@@ -49,7 +49,7 @@ JeevanChain is a **secure, digital-first civic infrastructure system** that:
 ## System Workflow
 
 1. Hospital submits birth/death record
-2. Record is sent to Central Registry Authority
+2. Record is sent to Registry Authority
 3. Authority reviews and:
    - Approves → Unique ID + Hash generated
    - Rejects → Sent back for correction
